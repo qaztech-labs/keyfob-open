@@ -15,7 +15,7 @@ This repository holds what builders need to understand the device: the system bl
 | On-air behaviour and security design (below) | |
 | ESP-IDF examples under Apache-2.0 | |
 
-Signing keys and other key material are never published.
+Signing keys, other key material and production design data are never published.
 
 ## Hardware (prototype)
 
