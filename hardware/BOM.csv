@@ -1,0 +1,7 @@
+block,part (module level),key specs,notes
+MCU and radio,ESP32-S3,"2x Xtensa LX7 240 MHz, Wi-Fi 2.4 GHz, BLE 5",single radio shared by Wi-Fi and BLE
+Memory,PSRAM + flash,"8 MB PSRAM, 32 MB flash",
+Display,2.06 in AMOLED touch panel,"410 x 502, capacitive touch",
+Timekeeping,real-time clock,,
+Audio,speaker + microphone,,used by Link voice
+Power,rechargeable battery + charger,USB-C,
